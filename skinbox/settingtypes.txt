@@ -1,1 +1,0 @@
-skinbox.picker_url (Skin picker web address) string https://vulfepackv.github.io/Skinbox-for-Luanti/
